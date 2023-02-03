@@ -9,7 +9,7 @@
 
 <br>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1000&color=29E92D&center=true&vCenter=true&width=1200&height=100&lines=I+am+Tofayel+Islam;professional+full+stack+developer;Laravel+%7C+Vue+js+%7C+Node+js+%7C+PHP+%7C+JavaScript;MySQL%20|%20MongoDB%20|%20NoSQL%20;Always+Learning+New+Programming+Languages" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=40&pause=1000&color=29E92D&center=true&vCenter=true&width=1200&height=100&lines=I+am+Tofayel+Islam;professional+full+stack+developer;React+%7C+Tailwind+js+%7C+Node+js+%7C+Python+%7C+JavaScript;MySQL%20|%20MongoDB%20|%20NoSQL%20;Always+Learning+New+Programming+Languages" alt="Typing SVG" /></a>
 
 <br> 
 <br>
