@@ -29,7 +29,7 @@
 
 <h2>👀 My github Stats</h2> 
 
-<div>
+<div align="left">
   <p align="center">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=YEL-59" alt="GitHub Stats" /> <br/><br/>
   </p>
